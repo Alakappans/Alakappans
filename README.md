@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Alakappans
 - 👀 I’m interested in solving numerical puzzles
 - 🌱 I’m currently learning python 
-- 💞️ I’m looking to collaborate on SQL and Python
+- 💞️ I’m looking to collaborate on SQL, Power BI and Python
 - 📫 How to reach me - alakappan95@gmail.com
 
 <!---
